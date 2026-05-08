@@ -33,6 +33,7 @@ CORE is a native macOS SwiftUI application that ingests OpenAPI / Postman specs 
 
 ## Contributing
 
+0. Run `./scripts/bootstrap.sh` (once) to generate the Xcode project and resolve Swift packages. This requires `xcodegen` and a compatible Swift toolchain; see `docs/plans/00-foundations/00-01-project-setup.md` for details.
 1. Pick a task from [`docs/plans/`](docs/plans/) with status `⬜ todo`.
 2. Branch off `develop`: `task/NN-MM-slug`.
 3. Follow the [Per-task SDLC workflow](docs/plans/README.md#per-task-sdlc-workflow): implement → lint → tests → build → a11y/smoke/perf → code review → commit → push.

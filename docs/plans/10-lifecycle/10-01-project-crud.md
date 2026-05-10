@@ -1,6 +1,6 @@
 # 10-01 Project CRUD + delete confirmation
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.11.1, §4.11+ deletion UX
 > **Estimated effort:** 3 hours
 > **Depends on:** [09-04 Export + nudge](../09-audit/09-04-export-nudge.md)

@@ -1,6 +1,6 @@
 # 08-01 ExecutionEngine actor + per-Source URLSession
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.6 architecture (no proxy, native URLSession)
 > **Estimated effort:** 3 hours
 > **Depends on:** [07-05 Multi-dashboard](../07-cards/07-05-multi-dashboard.md)

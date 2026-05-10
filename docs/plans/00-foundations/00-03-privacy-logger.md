@@ -1,6 +1,6 @@
 # 00-03 Privacy logger (OSLog)
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §7 (OSLog), §4.3 (no secrets in logs), §4.6+ (redact pipeline)
 > **Estimated effort:** 3 hours
 > **Depends on:** [00-02 SwiftData base](00-02-swiftdata-versioned.md)

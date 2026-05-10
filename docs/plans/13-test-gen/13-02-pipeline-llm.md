@@ -1,6 +1,6 @@
 # 13-02 Pipeline LLM (sh + json)
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.14.2 pipelines, §4.14.3 LLM strategy
 > **Estimated effort:** 4 hours
 > **Depends on:** [13-01 Curl + CSV deterministic](13-01-curl-csv.md)

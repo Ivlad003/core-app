@@ -1,6 +1,6 @@
 # 07-03 Form complex (array/object/oneOf/anyOf/allOf)
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.5 array/object/oneOf, G-P15 branch-switch
 > **Estimated effort:** 4 hours
 > **Depends on:** [07-02 Form primitives](07-02-form-primitives.md)

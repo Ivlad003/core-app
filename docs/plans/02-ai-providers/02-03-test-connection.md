@@ -1,6 +1,6 @@
 # 02-03 Test connection + model picker auto-fetch
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.9 (test connection per provider), §4.9+ UX
 > **Estimated effort:** 3 hours
 > **Depends on:** [02-02 Settings UI](02-02-settings-ui.md)

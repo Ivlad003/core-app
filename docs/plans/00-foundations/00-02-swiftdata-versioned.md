@@ -1,6 +1,6 @@
 # 00-02 SwiftData base + VersionedSchema
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §8, §8.1 of [main.spec.md](../../../main.spec.md)
 > **Estimated effort:** 3–4 hours
 > **Depends on:** [00-01 Project setup](00-01-project-setup.md)

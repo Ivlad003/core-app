@@ -1,6 +1,6 @@
 # 02-02 Provider settings UI
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.9+ (UX)
 > **Estimated effort:** 4 hours
 > **Depends on:** [02-01 Provider abstraction](02-01-provider-abstraction.md)

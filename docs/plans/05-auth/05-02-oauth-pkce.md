@@ -1,6 +1,6 @@
 # 05-02 OAuth 2.0 PKCE + ASWebAuthenticationSession
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.3 OAuth 2.0
 > **Estimated effort:** 4 hours
 > **Depends on:** [05-01 Simple auth](05-01-simple-auth.md)

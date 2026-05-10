@@ -1,6 +1,7 @@
 # 13-03 core-cli stub + Generated tab UI
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
+> **Spec:** §4.14 (CLI + UI)
 > **Spec:** §4.14 CLI/headless mode, §4.14.4 storage and UI
 > **Estimated effort:** 3 hours
 > **Depends on:** [13-02 Pipeline LLM](13-02-pipeline-llm.md)

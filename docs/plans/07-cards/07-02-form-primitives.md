@@ -1,6 +1,6 @@
 # 07-02 Form primitives + debounce
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.5 form rendering (string/number/boolean/file)
 > **Estimated effort:** 4 hours
 > **Depends on:** [07-01 Grid + lazy-mount](07-01-grid-lazy.md)

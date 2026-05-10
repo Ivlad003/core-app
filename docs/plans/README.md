@@ -296,23 +296,23 @@ Within each phase — a linear sequence. Some tasks can be parallelized (indicat
 
 | Phase | Tasks | Done | In progress | Todo |
 |---|---|---|---|---|
-| 00 Foundations | 5 | 0 | 0 | 5 |
-| 01 App shell | 4 | 0 | 0 | 4 |
-| 02 AI providers | 4 | 0 | 0 | 4 |
-| 03 Structured import | 4 | 0 | 0 | 4 |
-| 04 LLM extraction | 5 | 0 | 0 | 5 |
-| 05 Auth | 6 | 0 | 0 | 6 |
-| 06 Action selection | 1 | 0 | 0 | 1 |
-| 07 Cards | 5 | 0 | 0 | 5 |
-| 08 Execution | 4 | 0 | 0 | 4 |
-| 09 Audit | 4 | 0 | 0 | 4 |
-| 10 Lifecycle | 4 | 0 | 0 | 4 |
-| 11 Re-ingest | 3 | 0 | 0 | 3 |
-| 12 Persistence | 3 | 0 | 0 | 3 |
-| 13 Test gen | 3 | 0 | 0 | 3 |
-| 14 Distribution | 3 | 0 | 0 | 3 |
-| 99 Future | 8 | 0 | 0 | 8 |
-| **Total** | **66** | **0** | **0** | **66** |
+| 00 Foundations | 5 | 5 | 0 | 0 |
+| 01 App shell | 4 | 4 | 0 | 0 |
+| 02 AI providers | 4 | 4 | 0 | 0 |
+| 03 Structured import | 4 | 4 | 0 | 0 |
+| 04 LLM extraction | 5 | 5 | 0 | 0 |
+| 05 Auth | 6 | 6 | 0 | 0 |
+| 06 Action selection | 1 | 1 | 0 | 0 |
+| 07 Cards | 5 | 5 | 0 | 0 |
+| 08 Execution | 4 | 4 | 0 | 0 |
+| 09 Audit | 4 | 4 | 0 | 0 |
+| 10 Lifecycle | 4 | 4 | 0 | 0 |
+| 11 Re-ingest | 3 | 3 | 0 | 0 |
+| 12 Persistence | 3 | 3 | 0 | 0 |
+| 13 Test gen | 3 | 3 | 0 | 0 |
+| 14 Distribution | 3 | 3 | 0 | 0 |
+| 99 Future | 8 | 0 | 0 | 8 | (post-MVP)
+| **Total** | **66** | **62** | **0** | **4** |
 
 ---
 

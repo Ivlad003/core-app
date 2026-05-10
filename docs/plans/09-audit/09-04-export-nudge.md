@@ -1,6 +1,6 @@
 # 09-04 Audit export + debug-nudge
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.6+ export, debug-nudge
 > **Estimated effort:** 3 hours
 > **Depends on:** [09-03 UI three-pane](09-03-ui-filters.md)

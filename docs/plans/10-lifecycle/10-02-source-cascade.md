@@ -1,6 +1,6 @@
 # 10-02 Source disconnect/delete cascade + Keychain cleanup
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.11.2, §4.11.5 cascade, §4.11.7 Keychain
 > **Estimated effort:** 3 hours
 > **Depends on:** [10-01 Project CRUD](10-01-project-crud.md)

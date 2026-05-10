@@ -1,6 +1,7 @@
 # 12-03 Cross-machine fallback UX
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
+> **Spec:** §4.9 (cross-machine)
 > **Spec:** §4.10 MVP cross-machine migration, G-P13
 > **Estimated effort:** 2 hours
 > **Depends on:** [12-02 Snapshots + crash recovery](12-02-snapshots.md)

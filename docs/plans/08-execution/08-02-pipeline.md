@@ -1,6 +1,6 @@
 # 08-02 Pipeline (assembly + creds + rate-limit + cancel)
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.6 pipeline steps 1–8
 > **Estimated effort:** 4 hours
 > **Depends on:** [08-01 Engine actor](08-01-engine-actor.md)

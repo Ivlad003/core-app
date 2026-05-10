@@ -1,6 +1,7 @@
 # 11-02 Transactional apply
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
+> **Spec:** §4.12 (apply)
 > **Spec:** §4.12.5 transactionality
 > **Estimated effort:** 3 hours
 > **Depends on:** [11-01 Pipeline + matching](11-01-pipeline-matching.md)

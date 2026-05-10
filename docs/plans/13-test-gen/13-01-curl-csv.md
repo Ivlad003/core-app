@@ -1,6 +1,6 @@
 # 13-01 Curl test generator + CSV fixtures (deterministic)
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.14.1, §4.14.2 (curl + CSV), §4.14.2+ (data-driven)
 > **Estimated effort:** 4 hours
 > **Depends on:** [12-03 Cross-machine fallback UX](../12-persistence/12-03-cross-machine.md)

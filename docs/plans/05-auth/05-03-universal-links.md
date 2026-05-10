@@ -1,6 +1,6 @@
 # 05-03 Universal Links + custom URL scheme + anti-hijack
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.3 OAuth callback redirect URI, G-P3 (anti-hijacking)
 > **Estimated effort:** 4 hours
 > **Depends on:** [05-02 OAuth PKCE](05-02-oauth-pkce.md)

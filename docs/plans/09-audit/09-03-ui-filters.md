@@ -1,6 +1,6 @@
 # 09-03 Audit log UI (three-pane)
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.6+ viewing UI
 > **Estimated effort:** 4 hours
 > **Depends on:** [09-02 Retention + disk-full](09-02-retention.md)

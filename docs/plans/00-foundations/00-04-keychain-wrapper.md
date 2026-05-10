@@ -1,6 +1,6 @@
 # 00-04 Keychain wrapper
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.3, §4.7, §5 (Keychain), §4.11.7 (cleanup)
 > **Estimated effort:** 3–4 hours
 > **Depends on:** [00-03 Privacy logger](00-03-privacy-logger.md)

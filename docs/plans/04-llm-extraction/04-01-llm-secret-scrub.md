@@ -1,6 +1,6 @@
 # 04-01 LLM secret-scrub + provider routing
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.2 step 4, G-P10 (OWASP LLM01:2025)
 > **Estimated effort:** 3 hours
 > **Depends on:** [03-04 Source create UI](../03-structured-import/03-04-source-create-ui.md)

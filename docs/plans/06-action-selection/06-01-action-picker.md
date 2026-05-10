@@ -1,6 +1,6 @@
 # 06-01 Action picker UI
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.4
 > **Estimated effort:** 4 hours
 > **Depends on:** [05-06 Rotation + revocation](../05-auth/05-06-rotation-revocation.md)

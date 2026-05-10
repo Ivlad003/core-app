@@ -1,6 +1,7 @@
 # 12-02 Snapshots + crash recovery
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
+> **Spec:** §4.9 (snapshots)
 > **Spec:** §4.10 P0 (snapshots + crash recovery)
 > **Estimated effort:** 3 hours
 > **Depends on:** [12-01 Auto-save](12-01-autosave.md)

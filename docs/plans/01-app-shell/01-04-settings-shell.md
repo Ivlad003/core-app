@@ -1,6 +1,6 @@
 # 01-04 Settings shell
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.7 (Privacy & Security), §4.9+ (AI), §4.6+ (Storage), §5 (Updates)
 > **Estimated effort:** 3 hours
 > **Depends on:** [01-03 Passcode + Touch ID](01-03-passcode-touchid.md)

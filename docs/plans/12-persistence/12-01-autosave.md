@@ -1,6 +1,7 @@
 # 12-01 Auto-save + ⌘S + toolbar indicator
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
+> **Spec:** §4.9 (auto-save)
 > **Spec:** §4.10 P0 (auto-save + explicit save + indicator)
 > **Estimated effort:** 3 hours
 > **Depends on:** [11-03 Diff UI](../11-reingest/11-03-diff-ui.md)

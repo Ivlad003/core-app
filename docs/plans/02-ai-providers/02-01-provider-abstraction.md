@@ -1,6 +1,6 @@
 # 02-01 AISettings + provider abstraction
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.9, §8 (AISettings, AIProvider)
 > **Estimated effort:** 4 hours
 > **Depends on:** [01-04 Settings shell](../01-app-shell/01-04-settings-shell.md), [00-04 Keychain wrapper](../00-foundations/00-04-keychain-wrapper.md)

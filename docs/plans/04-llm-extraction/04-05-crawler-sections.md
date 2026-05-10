@@ -1,6 +1,6 @@
 # 04-05 URL crawler + section picker
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.13 (3 modes), §4.13.2+ (section opt-out)
 > **Estimated effort:** 4 hours
 > **Depends on:** [04-04 Review screen](04-04-review-screen.md)

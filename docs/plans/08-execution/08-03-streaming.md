@@ -1,6 +1,6 @@
 # 08-03 Streaming SSE / chunked
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.6 streaming responses
 > **Estimated effort:** 3 hours
 > **Depends on:** [08-02 Pipeline](08-02-pipeline.md)

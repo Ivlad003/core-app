@@ -1,6 +1,6 @@
 # 10-04 Orphan cards + Trash
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.5+ orphan, §4.11.6 Trash
 > **Estimated effort:** 3 hours
 > **Depends on:** [10-03 Card lifecycle + manual Action](10-03-card-action-manual.md)

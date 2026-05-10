@@ -1,6 +1,6 @@
 # 04-03 LLM extraction + provenance
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.2 steps 6–7, G-P11 (provenance)
 > **Estimated effort:** 4 hours
 > **Depends on:** [04-02 HTML chunking](04-02-html-chunking.md)

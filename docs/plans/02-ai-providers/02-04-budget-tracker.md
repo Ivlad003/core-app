@@ -1,6 +1,6 @@
 # 02-04 Monthly budget tracker
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.9 (budget cap), §10 risk #4 (token costs)
 > **Estimated effort:** 3 hours
 > **Depends on:** [02-03 Test connection](02-03-test-connection.md)

@@ -1,6 +1,6 @@
 # 05-05 Test connection + auto-pick endpoint
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.3 "Test connection"
 > **Estimated effort:** 3 hours
 > **Depends on:** [05-04 Refresh coordinator](05-04-refresh-coordinator.md)

@@ -1,6 +1,6 @@
 # 09-02 Retention + disk-full handler
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.6+ defaults + disk-full
 > **Estimated effort:** 3 hours
 > **Depends on:** [09-01 Store + logger](09-01-store-logger.md)

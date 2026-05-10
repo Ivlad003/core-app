@@ -1,6 +1,6 @@
 # 01-01 App lifecycle + main window
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §6, §1.1, §4.5 (dashboard shell)
 > **Estimated effort:** 3–4 hours
 > **Depends on:** [00-05 CI / lint](../00-foundations/00-05-ci-lint.md)

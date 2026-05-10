@@ -1,6 +1,6 @@
 # 04-04 Review screen UI
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.2 step 8 (Review screen), G-P11
 > **Estimated effort:** 4 hours
 > **Depends on:** [04-03 Extraction + provenance](04-03-extraction-provenance.md)

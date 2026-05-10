@@ -1,6 +1,7 @@
 # 11-03 Re-ingest diff UI sheet
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
+> **Spec:** §4.12 (UI)
 > **Spec:** §4.12+ UX
 > **Estimated effort:** 4 hours
 > **Depends on:** [11-02 Transactional apply](11-02-transactional-apply.md)

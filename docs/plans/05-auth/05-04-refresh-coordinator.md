@@ -1,6 +1,6 @@
 # 05-04 Refresh-mutex + rotation atomicity + wake handler
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.3 OAuth refresh strategy, G-P1/G-P2/G-P8/G-P9
 > **Estimated effort:** 4 hours
 > **Depends on:** [05-03 Universal Links](05-03-universal-links.md)

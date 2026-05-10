@@ -2,43 +2,97 @@
 
 > Turn any REST API documentation into a curated dashboard of cards.
 
+[![CI](https://github.com/kosmodev/api-to-ui-desktop-app/actions/workflows/ci.yml/badge.svg)](https://github.com/kosmodev/api-to-ui-desktop-app/actions/workflows/ci.yml)
+
 CORE is a native macOS SwiftUI application that ingests OpenAPI / Postman specs **or** unstructured text/HTML documentation (via LLM extraction), lets you pick the endpoints you actually use, and renders each one as a schema-driven card with a typed form, an Execute button, and a result panel — all running through native `URLSession` (no proxy, no CORS, no browser).
 
 ## Status
 
-📋 **Specification + plan only — no code yet.** Implementation starts at [`docs/plans/00-foundations/00-01-project-setup.md`](docs/plans/00-foundations/00-01-project-setup.md).
+🚀 **Phase 00 Foundations in progress** (4/5 tasks done)
+- ✅ 00-01 Project setup
+- ✅ 00-02 SwiftData base + VersionedSchema
+- ✅ 00-03 Privacy logger (OSLog)
+- ✅ 00-04 Keychain wrapper
+- ⬜ 00-05 CI / lint setup
+
+## Quick Start
+
+```bash
+# 1. Run bootstrap script to generate the Xcode project
+./scripts/bootstrap.sh
+
+# 2. Open in Xcode
+open CORE.xcworkspace
+
+# 3. Build and run (Cmd+R in Xcode)
+```
+
+## Development
+
+### Prerequisites
+
+- macOS 14.0+
+- Xcode 15.0+
+- Swift 5.10+
+- [SwiftLint](https://github.com/realm/SwiftLint) (optional, for lint)
+- [swift-format](https://github.com/apple/swift-format) (optional, for formatting)
+
+### Pre-commit Hooks
+
+Install pre-commit hooks (optional but recommended):
+
+```bash
+# For pre-commit.com
+pip install pre-commit
+pre-commit install
+
+# For lefthook
+brew install lefthook
+lefthook install
+```
+
+### Running Tests
+
+```bash
+xcodebuild test -scheme CORETests -destination 'platform=macOS'
+```
+
+### Running Lint
+
+```bash
+swiftlint lint --strict
+swift format lint -r . --strict
+```
+
+## Project Structure
+
+```
+CORE.xcworkspace          # Xcode workspace (use this, not .xcodeproj)
+├── CORE/                 # macOS application target
+│   ├── Sources/         # App entry point, AppDelegate
+│   └── Resources/        # Info.plist, Assets, Entitlements
+├── CORECore/             # Core library (Swift Package)
+│   └── Sources/         # Core functionality
+│       ├── Models/      # SwiftData models
+│       ├── Persistence/ # Migration and schema
+│       ├── Logging/     # OSLog logging
+│       └── Security/    # Keychain service
+├── CORETests/            # Unit tests
+└── COREUITests/          # UI tests
+```
+
+## Available Tasks
+
+See [docs/plans/README.md](docs/plans/README.md) for the full 66-task implementation plan.
+
+## Documentation
 
 | Document | Purpose |
 |---|---|
-| [main.spec.md](main.spec.md) | Full functional + non-functional spec (v0.4, ~1160 lines) |
-| [docs/plans/README.md](docs/plans/README.md) | 66-task implementation plan with mermaid DAG, SDLC workflow, status dashboard |
-| [predicted-issues.md](predicted-issues.md) | 20 known risks with mitigations, sourced from competitor research |
-| [vibe-test-report.md](vibe-test-report.md) | Pre-impl spec validation across 4 user scenarios |
-| [research-*.md](.) | 5 competitive research reports (API clients, low-code, LLM extraction, OAuth, macOS distribution) |
-
-## Highlights from the spec
-
-- **Native macOS, no server.** SwiftUI, SwiftData, Apple Keychain. Zero CORS, zero proxy.
-- **Three import paths.** OpenAPI URL, Postman collection, or unstructured text/HTML via LLM (provider-agnostic — OpenAI, Anthropic, Ollama).
-- **OAuth 2.0 with PKCE.** Universal Links primary, custom URL scheme fallback, per-Source refresh-mutex, atomic refresh-token rotation, wake-from-sleep proactive refresh.
-- **Lazy-mount dashboards.** 100+ cards at 60 FPS scroll; soft cap 300/dashboard.
-- **Audit log, retention, redact pipeline.** Per-Source `log_payloads` toggle, debug-nudge on errors, NDJSON/CSV export.
-- **Test + pipeline generation.** Deterministic curl + LLM-driven CRUD pipelines + CSV fixtures, runnable via `core-cli`.
-- **AI Agent Layer (v1.2 preview).** Cards exposed as function-calling tools — chat-with-API over your own dashboards.
-
-## Branches
-
-- `main` — protected; squash-merge from task branches only.
-- `develop` — integration branch for in-flight phases.
-
-## Contributing
-
-0. Run `./scripts/bootstrap.sh` (once) to generate the Xcode project and resolve Swift packages. This requires `xcodegen` and a compatible Swift toolchain; see `docs/plans/00-foundations/00-01-project-setup.md` for details.
-1. Pick a task from [`docs/plans/`](docs/plans/) with status `⬜ todo`.
-2. Branch off `develop`: `task/NN-MM-slug`.
-3. Follow the [Per-task SDLC workflow](docs/plans/README.md#per-task-sdlc-workflow): implement → lint → tests → build → a11y/smoke/perf → code review → commit → push.
-4. Open a PR to `develop`.
+| [main.spec.md](main.spec.md) | Full functional + non-functional spec |
+| [docs/plans/README.md](docs/plans/README.md) | 66-task implementation plan |
+| [predicted-issues.md](predicted-issues.md) | 20 known risks with mitigations |
 
 ## License
 
-TBD.
+TBD

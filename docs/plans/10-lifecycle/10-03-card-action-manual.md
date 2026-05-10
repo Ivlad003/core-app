@@ -1,6 +1,6 @@
 # 10-03 Card lifecycle + manual Action add
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.11.3 Action manual, §4.11.4 Card
 > **Estimated effort:** 3 hours
 > **Depends on:** [10-02 Source cascade](10-02-source-cascade.md)

@@ -1,6 +1,6 @@
 # 14-02 Code signing + notarization + Sparkle
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §5 (Distribution), §7 Auto-update
 > **Estimated effort:** 4 hours
 > **Depends on:** [14-01 Markdown export](14-01-markdown-export.md)

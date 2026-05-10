@@ -1,6 +1,6 @@
 # 07-01 Dashboard grid + lazy-mount
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.5 (12-col grid + lazy-mount + virtualization), G-P5
 > **Estimated effort:** 4 hours
 > **Depends on:** [06-01 Action picker](../06-action-selection/06-01-action-picker.md)

@@ -1,6 +1,6 @@
 # 07-05 Multi-dashboard + display overrides
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.5 multi-dashboard, card display name override
 > **Estimated effort:** 3 hours
 > **Depends on:** [07-04 Form binary + JSON-fallback](07-04-form-binary.md)

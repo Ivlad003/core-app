@@ -1,6 +1,6 @@
 # 08-04 Binary download + error classification
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.6 binary downloads + error classification table
 > **Estimated effort:** 3 hours
 > **Depends on:** [08-03 Streaming](08-03-streaming.md)

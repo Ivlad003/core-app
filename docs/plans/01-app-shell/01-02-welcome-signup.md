@@ -1,6 +1,6 @@
 # 01-02 Welcome window + signup
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.7, §4.7+
 > **Estimated effort:** 3–4 hours
 > **Depends on:** [01-01 App lifecycle](01-01-app-lifecycle.md)

@@ -1,6 +1,6 @@
 # 01-03 Optional passcode + Touch ID
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.7 (Login gate), G-P (PBKDF2 fix from predicted-issues)
 > **Estimated effort:** 4 hours
 > **Depends on:** [01-02 Welcome + signup](01-02-welcome-signup.md), [00-04 Keychain wrapper](../00-foundations/00-04-keychain-wrapper.md)

@@ -1,6 +1,6 @@
 # 07-04 Form binary + JSON-fallback
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.5 binary + JSON fallback
 > **Estimated effort:** 3 hours
 > **Depends on:** [07-03 Form complex](07-03-form-complex.md)

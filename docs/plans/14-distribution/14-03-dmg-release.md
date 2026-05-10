@@ -1,6 +1,6 @@
 # 14-03 .dmg packaging + release checklist
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §5 (Distribution — .dmg), §9 v1.0 release
 > **Estimated effort:** 3 hours
 > **Depends on:** [14-02 Codesign + Sparkle](14-02-codesign-sparkle.md)

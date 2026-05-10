@@ -1,6 +1,7 @@
 # 11-01 Re-ingest pipeline + matching strategy
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
+> **Spec:** §4.12 (re-ingest)
 > **Spec:** §4.12 pipeline, §4.12.3 matching
 > **Estimated effort:** 4 hours
 > **Depends on:** [10-04 Orphan + Trash](../10-lifecycle/10-04-orphan-trash.md)

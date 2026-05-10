@@ -1,26 +1,25 @@
-#!/usr/bin/env bash
-set -euo pipefail
+#!/bin/bash
+set -e
 
-# Minimal bootstrap script for CORE
-# - Generates Xcode project from project.yml via xcodegen
-# - Resolves Swift packages
-# This is a lightweight placeholder to make the repository bootstrappable.
+echo "=== CORE Project Bootstrap ==="
 
-echo "CORE bootstrap: generating Xcode project (if xcodegen is installed) and resolving Swift packages"
-
-if command -v xcodegen >/dev/null 2>&1; then
-  echo "Running: xcodegen generate"
-  xcodegen generate
-else
-  echo "xcodegen not found. Install with: brew install xcodegen"
-  echo "You can still run the script once xcodegen is available."
+# Check for XcodeGen
+if ! command -v xcodegen &> /dev/null; then
+    echo "Installing XcodeGen..."
+    brew install xcodegen
 fi
 
-if command -v swift >/dev/null 2>&1; then
-  echo "Resolving Swift packages: swift package resolve"
-  swift package resolve
-else
-  echo "swift toolchain not available in PATH; please install a compatible Swift toolchain to resolve packages"
-fi
+# Check for required tools
+command -v swift &> /dev/null || { echo "Swift not found"; exit 1; }
 
-echo "Bootstrap finished (placeholder). If project.yml is missing, create it according to docs/plans/00-foundations/00-01-project-setup.md"
+# Generate Xcode project
+echo "Generating Xcode project..."
+xcodegen generate
+
+# Resolve Swift packages
+echo "Resolving Swift packages..."
+xcodebuild -resolvePackageDependencies -project CORE.xcodeproj -scheme CORE
+
+echo ""
+echo "=== Bootstrap Complete ==="
+echo "Open CORE.xcworkspace in Xcode and build."

@@ -1,6 +1,6 @@
 # 04-02 HTML normalize + chunking
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.2 step 2 (HTML normalize), step 3 (chunking)
 > **Estimated effort:** 3 hours
 > **Depends on:** [04-01 LLM secret-scrub](04-01-llm-secret-scrub.md)

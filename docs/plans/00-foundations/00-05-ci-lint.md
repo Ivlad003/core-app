@@ -1,6 +1,6 @@
 # 00-05 CI / lint setup
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §7 (Observability)
 > **Estimated effort:** 3 hours
 > **Depends on:** [00-04 Keychain wrapper](00-04-keychain-wrapper.md)

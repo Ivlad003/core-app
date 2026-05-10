@@ -1,6 +1,6 @@
 # 05-01 API-key + Basic + Bearer + Custom auth
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.3 (supported schemes)
 > **Estimated effort:** 4 hours
 > **Depends on:** [04-05 Crawler + section picker](../04-llm-extraction/04-05-crawler-sections.md), [00-04 Keychain wrapper](../00-foundations/00-04-keychain-wrapper.md)

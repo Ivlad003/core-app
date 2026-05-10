@@ -1,6 +1,6 @@
 # 00-01 Project setup
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §6, §7 of [main.spec.md](../../../main.spec.md)
 > **Estimated effort:** 3–4 hours
 > **Depends on:** — (entry point)

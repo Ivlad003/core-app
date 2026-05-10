@@ -1,6 +1,6 @@
 # 09-01 Audit store + logger pipeline + redact
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.6+ storage, §4.6+ redact
 > **Estimated effort:** 4 hours
 > **Depends on:** [08-04 Binary + errors](../08-execution/08-04-binary-errors.md)

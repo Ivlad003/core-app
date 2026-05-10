@@ -1,6 +1,6 @@
 # 14-01 Markdown export
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.8
 > **Estimated effort:** 3 hours
 > **Depends on:** [13-03 core-cli + Generated tab UI](../13-test-gen/13-03-cli-ui.md)

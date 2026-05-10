@@ -1,6 +1,6 @@
 # 05-06 Credential rotation + OAuth revocation
 
-> **Status:** ⬜ todo
+> **Status:** ✅ done
 > **Spec:** §4.3 Rotation flow + OAuth revocation
 > **Estimated effort:** 3 hours
 > **Depends on:** [05-05 Test connection](05-05-test-connection.md)

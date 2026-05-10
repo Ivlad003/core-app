@@ -67,3 +67,7 @@ fastlane/test_output
 *.cer
 *.mobileprovision
 secrets/
+
+# Coverage artifacts
+*.profraw
+*.profdata

@@ -1,0 +1,22 @@
+# Pre-commit configuration for CORE
+# See https://pre-commit.com
+
+repos:
+  - repo: local
+    hooks:
+      - id: swiftlint
+        name: SwiftLint
+        entry: swiftlint lint --strict
+        language: system
+        files: '\.swift$'
+        exclude: '.*Tests\.swift$|.*Tests\.m$'
+        pass_filenames: true
+
+      - id: swift-format-check
+        name: Swift Format Check
+        entry: swift format lint -f
+        language: system
+        files: '\.swift$'
+        exclude: '.*Tests\.swift$'
+        pass_filenames: true
+        args: ['--strict']

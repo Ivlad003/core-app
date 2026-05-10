@@ -1,0 +1,136 @@
+# SwiftLint configuration for CORE
+
+# Excluded directories
+excluded:
+  - .build
+  - DerivedData
+  - Carthage
+  - Pods
+  - SwiftPackageManager
+
+# Line length
+line_length:
+  warning: 120
+  error: 140
+  ignores_comments: true
+  ignores_function_declarations: true
+  ignores_urls: true
+
+# Type and function names
+type_name:
+  min_length: 1
+  max_length: 60
+  excluded:
+    - ID
+    - UUID
+
+identifier_name:
+  min_length:
+    warning: 1
+  max_length:
+    warning: 60
+    error: 80
+
+# Disabled rules by default that we don't want
+disabled_rules:
+  - legacy_constant
+  - force_cast
+
+# Opt-in rules
+opt_in_rules:
+  - empty_count
+  - closure_spacing
+  - contains_over_first_not_nil
+  - fatal_error_message
+  - first_where
+  - multiline_arguments
+  - multiline_function_chains
+  - toggle_bool
+  - redundant_nil_coalescing
+  - pattern_matching_keywords
+  - redundant_type_annotation
+
+# Custom rules
+custom_rules:
+  # Ban print() in production code
+  no_print:
+    name: "No print statements"
+    regex: '^\s*print\s*\('
+    message: "Don't use print() in production code. Use os.Logger instead."
+    included: "Sources/**/*.swift"
+    excluded:
+      - "**/*Tests.swift"
+      - "**/*Tests.m"
+  
+  # Ban direct SecItem API calls
+  no_direct_secitem:
+    name: "No direct Security framework calls"
+    regex: '(SecItemAdd|SecItemCopyMatching|SecItemUpdate|SecItemDelete)\s*\('
+    message: "Don't call Security framework directly. Use KeychainService instead."
+    included: "Sources/**/*.swift"
+  
+  # Ban http:// in production code
+  force_https:
+    name: "No HTTP URLs"
+    regex: '(https?|http)://(?!localhost)'
+    message: "Use HTTPS URLs in production code."
+    included: "Sources/**/*.swift"
+  
+  # Enforce @MainActor on UI-related code
+  main_actor_required:
+    name: "MainActor required for UI code"
+    regex: '(class|struct)\s+\w+.*View.*\{'
+    message: "UI views should be marked with @MainActor."
+    included: "Sources/**/*.swift"
+    excluded:
+      - "**/*Tests.swift"
+
+# Force try
+force_try:
+  severity: warning
+
+# Force unwrap (warning, not error)
+force_unwraps:
+  severity: warning
+  exception_pattern: '\(as!\s*\w+\)'
+  exception_rregex: 'as \w+\?'
+
+# Numbers
+number_separator:
+  severity: warning
+
+# File length
+file_length:
+  warning: 500
+  error: 1000
+  ignore_comment: true
+
+# Type body length
+type_body_length:
+  warning: 400
+  error: 800
+
+# Function body length
+function_body_length:
+  warning: 60
+  error: 100
+
+# Cyclomatic complexity
+cyclomatic_complexity:
+  warning: 15
+  error: 25
+
+# Nesting
+nesting:
+  type_level:
+    warning: 2
+  function_level:
+    warning: 3
+
+# TODO/FIXME
+todo:
+  severity: warning
+
+# MARK comment
+mark:
+  severity: warning
